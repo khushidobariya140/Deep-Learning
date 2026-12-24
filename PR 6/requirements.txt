@@ -1,0 +1,8 @@
+transformers>=4.44,<5
+torch
+datasets
+sentencepiece
+matplotlib
+seaborn
+numpy
+pandas
